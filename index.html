@@ -356,6 +356,7 @@ footer{background:var(--deepest);color:#C9D8C6;padding:52px 0 40px}
         <input type="hidden" name="utm_source" id="utmSource">
         <input type="hidden" name="utm_medium" id="utmMedium">
         <input type="hidden" name="utm_campaign" id="utmCampaign">
+        <input type="hidden" name="utm_content" id="utmContent">
         <input type="hidden" name="referrer" id="referrerField">
         <button class="btn" type="submit" id="submitBtn">
           <span data-i18n="f_submit">Entrar na lista de espera</span>
@@ -609,6 +610,7 @@ function applyLang(lang) {
   document.getElementById('utmSource').value = p.get('utm_source') || '';
   document.getElementById('utmMedium').value = p.get('utm_medium') || '';
   document.getElementById('utmCampaign').value = p.get('utm_campaign') || '';
+  document.getElementById('utmContent').value = p.get('utm_content') || '';
   document.getElementById('referrerField').value = document.referrer || '';
 })();
 
@@ -634,6 +636,7 @@ const WAITLIST_ENDPOINT = 'https://rzjxgxlesvqompnxcrue.supabase.co/functions/v1
         utm_source: document.getElementById('utmSource').value,
         utm_medium: document.getElementById('utmMedium').value,
         utm_campaign: document.getElementById('utmCampaign').value,
+        utm_content: document.getElementById('utmContent').value,
         referrer: document.referrer || ''
       }),
       keepalive: true
@@ -658,6 +661,7 @@ document.querySelectorAll('[data-cta]').forEach(function (a) {
           utm_source: document.getElementById('utmSource').value,
           utm_medium: document.getElementById('utmMedium').value,
           utm_campaign: document.getElementById('utmCampaign').value,
+          utm_content: document.getElementById('utmContent').value,
           referrer: document.referrer || ''
         }),
         keepalive: true
@@ -697,6 +701,7 @@ document.getElementById('waitlistForm').addEventListener('submit', async functio
     utm_source: document.getElementById('utmSource').value,
     utm_medium: document.getElementById('utmMedium').value,
     utm_campaign: document.getElementById('utmCampaign').value,
+    utm_content: document.getElementById('utmContent').value,
     referrer: document.getElementById('referrerField').value,
     _honey: honey,
     _ts: window.__wlT0 || 0
