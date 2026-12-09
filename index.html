@@ -16,10 +16,14 @@
 <meta name="twitter:title" id="twTitle" content="MALYZ — Where cleaners become CEOs.">
 <meta name="twitter:description" id="twDesc" content="Você começou limpando casas, mas hoje você tem uma empresa. MALYZ — Where cleaners become CEOs.">
 <link rel="icon" type="image/png" href="assets/symbol.png">
-<link rel="preload" href="assets/fonts/manrope-var.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/jakarta-400.woff2" as="font" type="font/woff2" crossorigin>
 <style>
-@font-face{font-family:'Manrope';src:url('assets/fonts/manrope-var.woff2') format('woff2');font-weight:200 800;font-style:normal;font-display:swap}
-@font-face{font-family:'Manrope';src:url('assets/fonts/manrope-var.woff2') format('woff2');font-weight:200 800;font-style:italic;font-display:swap}
+@font-face{font-family:'Plus Jakarta Sans';src:url('assets/fonts/jakarta-400-ext.woff2') format('woff2');font-weight:400;font-style:normal;font-display:swap;unicode-range:U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF}
+@font-face{font-family:'Plus Jakarta Sans';src:url('assets/fonts/jakarta-400.woff2') format('woff2');font-weight:400;font-style:normal;font-display:swap;unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
+@font-face{font-family:'Plus Jakarta Sans';src:url('assets/fonts/jakarta-600-ext.woff2') format('woff2');font-weight:600;font-style:normal;font-display:swap;unicode-range:U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF}
+@font-face{font-family:'Plus Jakarta Sans';src:url('assets/fonts/jakarta-600.woff2') format('woff2');font-weight:600;font-style:normal;font-display:swap;unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
+@font-face{font-family:'Plus Jakarta Sans';src:url('assets/fonts/jakarta-i400-ext.woff2') format('woff2');font-weight:400;font-style:italic;font-display:swap;unicode-range:U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF}
+@font-face{font-family:'Plus Jakarta Sans';src:url('assets/fonts/jakarta-i400.woff2') format('woff2');font-weight:400;font-style:italic;font-display:swap;unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
 :root{
   --cream:#F7F6F0; --cream-2:#FAFAF7; --white:#FFFFFF; --forest:#164B35; --deep:#103D2B;
   --soft:#E4EDDF; --muted:#46564B; --border:#E2E5DF; --deepest:#0B3520;
@@ -27,11 +31,11 @@
 }
 *{margin:0;padding:0;box-sizing:border-box}
 html{scroll-behavior:smooth}
-body{font-family:'Manrope',system-ui,-apple-system,'Segoe UI',sans-serif;background:var(--cream);color:var(--muted);line-height:1.55;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+body{font-family:'Plus Jakarta Sans',system-ui,-apple-system,'Segoe UI',sans-serif;background:var(--cream);color:var(--muted);line-height:1.55;-webkit-font-smoothing:antialiased;overflow-x:hidden}
 img{display:block;max-width:100%}
 a{color:var(--forest)}
 .wrap{max-width:1120px;margin:0 auto;padding:0 22px}
-h1,h2,h3{color:var(--deep);line-height:1.16;letter-spacing:-.01em}
+h1,h2,h3{color:var(--deep);line-height:1.16;letter-spacing:-.01em;font-weight:600}
 .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;background:var(--forest);color:#fff;font-weight:600;font-size:16.5px;padding:0 32px;border-radius:999px;text-decoration:none;border:none;cursor:pointer;min-height:54px;transition:background .15s ease}
 .btn:hover{background:var(--deep)}
 .btn.small{padding:0 22px;min-height:42px;font-size:14.5px;background:var(--deep)}
@@ -44,13 +48,12 @@ header{position:sticky;top:0;z-index:60;background:rgba(247,246,240,.94);backdro
 .logo img{height:34px;width:auto}
 .header-right{margin-left:auto;display:flex;align-items:center;gap:10px}
 .lang{display:flex;align-items:center;gap:2px}
-.lang button{border:none;background:transparent;font:inherit;font-size:.74rem;font-weight:500;color:var(--muted);padding:6px 9px;border-radius:999px;cursor:pointer;letter-spacing:.02em}
+.lang button{border:none;background:transparent;font:inherit;font-size:.74rem;font-weight:400;color:var(--muted);padding:6px 9px;border-radius:999px;cursor:pointer;letter-spacing:.02em}
 .lang button[aria-pressed="true"]{background:var(--soft);color:var(--deep);font-weight:600}
 /* ---------- hero ---------- */
-.hero{background:var(--cream);padding:40px 0 0;text-align:center;overflow:hidden}
-.hero .brandmark{width:min(348px,84vw);height:auto;margin:0 auto}
-.hero-phrase{font-size:clamp(27px,6.9vw,46px);color:var(--deep);line-height:1.18;margin:26px auto 0;max-width:820px}
-.hero-phrase .l1{display:block;font-weight:500}
+.hero{background:var(--cream);padding:30px 0 0;text-align:center;overflow:hidden}
+.hero-phrase{font-size:clamp(27px,6.9vw,46px);color:var(--deep);line-height:1.18;margin:2px auto 0;max-width:820px}
+.hero-phrase .l1{display:block;font-weight:400}
 .hero-phrase .l2{display:block;font-weight:600}
 .slogan-rules{display:flex;align-items:center;justify-content:center;gap:14px;margin:20px auto 0;max-width:520px}
 .slogan-rules::before,.slogan-rules::after{content:"";height:1px;flex:1;background:rgba(22,75,53,.35)}
@@ -107,9 +110,11 @@ section{padding:52px 0}
 .film-play:hover .disc{transform:scale(1.06)}
 .film-play .disc svg{width:28px;height:28px;fill:var(--deep);margin-left:4px}
 .film-play.hide{opacity:0;pointer-events:none;transition:opacity .3s ease}
-.film h2{color:var(--deep);font-size:clamp(26px,5.4vw,34px);font-weight:600;margin:0 0 24px;line-height:1.22}
 /* ---------- funcionalidades ---------- */
 .features{background:var(--cream)}
+.features .trans{text-align:center;max-width:720px;margin:0 auto 26px}
+.features .trans-t{color:var(--deep);font-weight:600;font-size:clamp(21px,5vw,27px);line-height:1.25}
+.features .trans-p{font-size:15.5px;margin-top:8px;line-height:1.5}
 .features .sec-title{text-align:center;font-size:clamp(26px,5.6vw,32px);font-weight:600;margin-bottom:34px}
 .features .sec-title span{display:block}
 .feat-grid{display:grid;grid-template-columns:1fr;gap:14px;max-width:880px;margin:0 auto}
@@ -133,9 +138,8 @@ section{padding:52px 0}
 .closing::before{content:"";position:absolute;top:-29px;left:50%;transform:translateX(-50%);width:130%;max-width:1600px;height:60px;background:var(--deep);border-radius:50%}
 .closing .wrap{position:relative}
 .closing .fin-lines h2{color:#fff;font-size:clamp(26px,5.8vw,34px);line-height:1.22}
-.closing .fin-lines .a{display:block;font-weight:500}
+.closing .fin-lines .a{display:block;font-weight:400}
 .closing .fin-lines .b{display:block;font-weight:600}
-.closing .fin-sub{margin-top:16px;font-size:16px;color:rgba(255,255,255,.85)}
 .closing .cta-row{margin-top:26px}
 .closing .fin-brand{margin:34px auto 0}
 .closing .fin-brand img{height:42px;width:auto;margin:0 auto}
@@ -181,8 +185,8 @@ footer{background:var(--deepest);color:#C9D8C6;padding:52px 0 40px}
   .lang button{padding:5px 8px;font-size:.7rem}
   header .btn.small{padding:0 16px;min-height:38px;font-size:.85rem}
   section{padding:42px 0}
-  .hero{padding-top:26px}
-  .hero-phrase{margin-top:20px}
+  .hero{padding-top:18px}
+  .hero-phrase{margin-top:0}
   .bens{gap:26px 14px;margin-top:38px}
   .showcase{margin-top:26px}
   .form-card{padding:28px 20px}
@@ -215,11 +219,10 @@ footer{background:var(--deepest);color:#C9D8C6;padding:52px 0 40px}
 <!-- HERO (§6) + BENEFÍCIOS (§7) + VITRINE (§8) -->
 <section class="hero">
   <div class="wrap">
-    <img class="brandmark rv" src="assets/logo-horizontal-transp.png" alt="MALYZ" width="560" height="145">
     <h1 class="hero-phrase rv"><span class="l1" data-i18n="hero_a">Você começou limpando casas,</span> <span class="l2" data-i18n="hero_b">mas hoje você tem uma empresa.</span></h1>
     <div class="slogan-rules rv"><span>Where cleaners become CEOs.</span></div>
     <div class="cta-row rv">
-      <a class="btn" href="#cadastro" data-cta="/cta/hero" data-i18n="cta_join">Quero fazer parte</a>
+      <a class="btn" href="#cadastro" data-cta="/cta/hero" data-i18n="cta_join">Quero conhecer o MALYZ</a>
     </div>
   </div>
   <div class="bens rv">
@@ -278,7 +281,6 @@ footer{background:var(--deepest);color:#C9D8C6;padding:52px 0 40px}
         </button>
       </div>
       <div class="rv">
-        <h2 data-i18n="film_h2">Você merece se sentir a empresária que já é.</h2>
         <button type="button" class="btn" id="filmeBtn" data-cta="/cta/film"><span aria-hidden="true">▶</span> <span data-i18n="film_play">Assistir ao filme</span></button>
       </div>
     </div>
@@ -288,6 +290,10 @@ footer{background:var(--deepest);color:#C9D8C6;padding:52px 0 40px}
 <!-- FUNCIONALIDADES (§11) -->
 <section class="features" id="beneficios">
   <div class="wrap">
+    <div class="trans rv">
+      <p class="trans-t" data-i18n="trans_t">Sua empresa não precisa ser grande para ser bem organizada.</p>
+      <p class="trans-p" data-i18n="trans_p">Trabalhando sozinha ou liderando uma equipe, o MALYZ cresce com você.</p>
+    </div>
     <h2 class="sec-title rv"><span data-i18n="feat_a">Tudo o que sua empresa precisa.</span> <span data-i18n="feat_b">Em um só lugar.</span></h2>
     <div class="feat-grid">
       <article class="feat rv">
@@ -330,11 +336,10 @@ footer{background:var(--deepest);color:#C9D8C6;padding:52px 0 40px}
 <section class="closing">
   <div class="wrap">
     <div class="fin-lines rv">
-      <h2><span class="a" data-i18n="fin_a">Você cuida das casas.</span> <span class="b" data-i18n="fin_b">O MALYZ facilita sua rotina.</span></h2>
-      <p class="fin-sub" data-i18n="fin_sub">Mais tempo. Mais controle. Mais liberdade.</p>
+      <h2><span class="a" data-i18n="fin_a">Você merece se sentir a empresária que já é.</span> <span class="b" data-i18n="fin_b">MALYZ.</span></h2>
     </div>
     <div class="cta-row rv">
-      <a class="btn cream" href="#cadastro" data-cta="/cta/closing" data-i18n="cta_join">Quero fazer parte</a>
+      <a class="btn cream" href="#cadastro" data-cta="/cta/closing" data-i18n="cta_join">Quero conhecer o MALYZ</a>
     </div>
     <div class="fin-brand rv">
       <img src="assets/logo-horizontal-white.png" alt="MALYZ" width="560" height="145">
@@ -351,27 +356,6 @@ footer{background:var(--deepest);color:#C9D8C6;padding:52px 0 40px}
         <div class="field">
           <label for="fEmail" data-i18n="f_email">E-mail *</label>
           <input type="email" id="fEmail" name="email" autocomplete="email" required placeholder="Seu e-mail">
-        </div>
-        <div class="field">
-          <label for="fLang" data-i18n="f_lang">Idioma preferido (opcional)</label>
-          <select id="fLang" name="language">
-            <option value="English">English</option>
-            <option value="Português" selected>Português</option>
-            <option value="Español">Español</option>
-          </select>
-        </div>
-        <div class="field">
-          <label for="fTeam" data-i18n="f_team">Quantas pessoas trabalham com você? (Opcional)</label>
-          <select id="fTeam" name="team_size">
-            <option value="" disabled selected data-i18n="f_team_ph">Quantas pessoas trabalham com você?</option>
-            <option value="Solo (just me)" data-i18n="team_solo">Trabalho sozinha</option>
-            <option value="1-5 helpers" data-i18n="team_15">1–5 helpers</option>
-            <option value="6-10 helpers" data-i18n="team_610">6–10 helpers</option>
-            <option value="11-15 helpers" data-i18n="team_1115">11–15 helpers</option>
-            <option value="16-20 helpers" data-i18n="team_1620">16–20 helpers</option>
-            <option value="21-30 helpers" data-i18n="team_2130">21–30 helpers</option>
-            <option value="30+ helpers" data-i18n="team_30p">Mais de 30 helpers</option>
-          </select>
         </div>
         <!-- honeypot anti-spam: humanos nunca veem nem preenchem -->
         <input type="text" name="_honey" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
@@ -433,7 +417,7 @@ pt: {
   og_locale: "pt_BR",
   cta_short: "Entrar na lista",
   hero_a: "Você começou limpando casas,", hero_b: "mas hoje você tem uma empresa.",
-  cta_join: "Quero fazer parte",
+  cta_join: "Quero conhecer o MALYZ",
   b1t: "Sua equipe ao vivo", b1p: "Localização em tempo real.",
   b2t: "Sua agenda organizada", b2p: "Todas as suas faxinas.",
   b3t: "Seu dinheiro sob controle", b3p: "Ganhos, gastos e lucros.",
@@ -441,8 +425,9 @@ pt: {
   hero_caption: "Telas reais do aplicativo, com dados de uma empresa de demonstração.",
   dor_a: "Sua última faxina acabou.", dor_b: "Seu trabalho não.",
   dor_p: "Chega de perder horas com mensagens, cadernos e contas.",
-  film_h2: "Você merece se sentir a empresária que já é.", film_play: "Assistir ao filme",
+  film_play: "Assistir ao filme",
   feat_a: "Tudo o que sua empresa precisa.", feat_b: "Em um só lugar.",
+  trans_t: "Sua empresa não precisa ser grande para ser bem organizada.", trans_p: "Trabalhando sozinha ou liderando uma equipe, o MALYZ cresce com você.",
   f1t: "Localização ao vivo", f1p: "Veja no mapa onde sua equipe está em tempo real.",
   f2t: "Sua agenda", f2p: "Organize suas faxinas sem esquecer nenhum compromisso.",
   f3t: "Seu dinheiro", f3p: "Saiba quanto ganhou, quanto gastou e quanto sobrou.",
@@ -451,12 +436,9 @@ pt: {
   f5t: "Seus clientes", f5p: "Tenha todas as informações dos seus clientes em um só lugar.",
   f6t: "Sem barreiras de idioma", f6p: "Converse com seus clientes e sua equipe com tradução integrada.",
   f7t: "Avaliações das clientes", f7p: "Receba avaliações das suas clientes e saiba o que elas acharam do seu trabalho.",
-  fin_a: "Você cuida das casas.", fin_b: "O MALYZ facilita sua rotina.",
-  fin_sub: "Mais tempo. Mais controle. Mais liberdade.",
+  fin_a: "Você merece se sentir a empresária que já é.", fin_b: "MALYZ.",
   form_title: "Faça parte do futuro das empresas de limpeza.", form_sub: "Cadastre-se para ser avisada do lançamento.",
-  f_name: "Nome completo *", f_email: "E-mail *", f_lang: "Idioma preferido (opcional)", f_team: "Quantas pessoas trabalham com você? (Opcional)",
-  f_team_ph: "Quantas pessoas trabalham com você?", team_solo: "Trabalho sozinha", team_15: "1–5 helpers", team_610: "6–10 helpers",
-  team_1115: "11–15 helpers", team_1620: "16–20 helpers", team_2130: "21–30 helpers", team_30p: "Mais de 30 helpers",
+  f_name: "Nome completo *", f_email: "E-mail *",
   f_submit: "Entrar na lista de espera",
   f_consent: "Quero receber e-mails sobre o lançamento do MALYZ e novidades do produto.", f_privacy_link: "Política de Privacidade",
   f_marketing: "Quero receber também ofertas e conteúdos para donas de empresas de limpeza. (Opcional)",
@@ -486,7 +468,7 @@ en: {
   og_locale: "en_US",
   cta_short: "Join the list",
   hero_a: "You started out cleaning houses,", hero_b: "but today you run a company.",
-  cta_join: "Count me in",
+  cta_join: "I want to meet MALYZ",
   b1t: "Your team, live", b1p: "Real-time location.",
   b2t: "Your schedule, organized", b2p: "All your cleanings.",
   b3t: "Your money under control", b3p: "Earnings, expenses and profits.",
@@ -494,8 +476,9 @@ en: {
   hero_caption: "Real app screens, with data from a demo company.",
   dor_a: "Your last cleaning is over.", dor_b: "Your work isn't.",
   dor_p: "No more losing hours to messages, notebooks and math.",
-  film_h2: "You deserve to feel like the business owner you already are.", film_play: "Watch the film",
+  film_play: "Watch the film",
   feat_a: "Everything your company needs.", feat_b: "In one place.",
+  trans_t: "Your business doesn't need to be big to be well organized.", trans_p: "Working on your own or leading a team, MALYZ grows with you.",
   f1t: "Live location", f1p: "See on the map where your team is, in real time.",
   f2t: "Your schedule", f2p: "Organize your cleanings without missing a single appointment.",
   f3t: "Your money", f3p: "Know how much you earned, how much you spent and how much is left.",
@@ -504,12 +487,9 @@ en: {
   f5t: "Your clients", f5p: "Keep all your clients' information in one place.",
   f6t: "No language barriers", f6p: "Talk with your clients and your team with built-in translation.",
   f7t: "Client reviews", f7p: "Receive reviews from your clients and know what they thought of your work.",
-  fin_a: "You take care of the houses.", fin_b: "MALYZ makes your routine easier.",
-  fin_sub: "More time. More control. More freedom.",
+  fin_a: "You deserve to feel like the business owner you already are.", fin_b: "MALYZ.",
   form_title: "Be part of the future of cleaning companies.", form_sub: "Sign up to be notified at launch.",
-  f_name: "Full name *", f_email: "Email address *", f_lang: "Preferred language (optional)", f_team: "How many people work with you? (Optional)",
-  f_team_ph: "How many people work with you?", team_solo: "I work alone", team_15: "1–5 helpers", team_610: "6–10 helpers",
-  team_1115: "11–15 helpers", team_1620: "16–20 helpers", team_2130: "21–30 helpers", team_30p: "30+ helpers",
+  f_name: "Full name *", f_email: "Email address *",
   f_submit: "Join the waitlist",
   f_consent: "Email me about the MALYZ launch and product news.", f_privacy_link: "Privacy Policy",
   f_marketing: "Also send me offers and content for cleaning business owners. (Optional)",
@@ -539,7 +519,7 @@ es: {
   og_locale: "es_US",
   cta_short: "Entrar en la lista",
   hero_a: "Empezaste limpiando casas,", hero_b: "pero hoy tienes una empresa.",
-  cta_join: "Quiero ser parte",
+  cta_join: "Quiero conocer MALYZ",
   b1t: "Tu equipo en vivo", b1p: "Ubicación en tiempo real.",
   b2t: "Tu agenda organizada", b2p: "Todas tus limpiezas.",
   b3t: "Tu dinero bajo control", b3p: "Ingresos, gastos y beneficios.",
@@ -547,8 +527,9 @@ es: {
   hero_caption: "Pantallas reales de la aplicación, con datos de una empresa de demostración.",
   dor_a: "Tu última limpieza terminó.", dor_b: "Tu trabajo no.",
   dor_p: "Basta de perder horas con mensajes, cuadernos y cuentas.",
-  film_h2: "Mereces sentirte la empresaria que ya eres.", film_play: "Ver la película",
+  film_play: "Ver la película",
   feat_a: "Todo lo que tu empresa necesita.", feat_b: "En un solo lugar.",
+  trans_t: "Tu empresa no necesita ser grande para estar bien organizada.", trans_p: "Trabajando sola o liderando un equipo, MALYZ crece contigo.",
   f1t: "Ubicación en vivo", f1p: "Ve en el mapa dónde está tu equipo en tiempo real.",
   f2t: "Tu agenda", f2p: "Organiza tus limpiezas sin olvidar ningún compromiso.",
   f3t: "Tu dinero", f3p: "Sabe cuánto ganaste, cuánto gastaste y cuánto quedó.",
@@ -557,12 +538,9 @@ es: {
   f5t: "Tus clientas", f5p: "Ten toda la información de tus clientas en un solo lugar.",
   f6t: "Sin barreras de idioma", f6p: "Conversa con tus clientas y tu equipo con traducción integrada.",
   f7t: "Evaluaciones de las clientas", f7p: "Recibe evaluaciones de tus clientas y sabe qué les pareció tu trabajo.",
-  fin_a: "Tú cuidas las casas.", fin_b: "MALYZ facilita tu rutina.",
-  fin_sub: "Más tiempo. Más control. Más libertad.",
+  fin_a: "Mereces sentirte la empresaria que ya eres.", fin_b: "MALYZ.",
   form_title: "Sé parte del futuro de las empresas de limpieza.", form_sub: "Regístrate para recibir el aviso del lanzamiento.",
-  f_name: "Nombre completo *", f_email: "Correo electrónico *", f_lang: "Idioma preferido (opcional)", f_team: "¿Cuántas personas trabajan contigo? (Opcional)",
-  f_team_ph: "¿Cuántas personas trabajan contigo?", team_solo: "Trabajo sola", team_15: "1–5 helpers", team_610: "6–10 helpers",
-  team_1115: "11–15 helpers", team_1620: "16–20 helpers", team_2130: "21–30 helpers", team_30p: "Más de 30 helpers",
+  f_name: "Nombre completo *", f_email: "Correo electrónico *",
   f_submit: "Entrar en la lista de espera",
   f_consent: "Quiero recibir correos sobre el lanzamiento de MALYZ y novedades del producto.", f_privacy_link: "Política de Privacidad",
   f_marketing: "También quiero recibir ofertas y contenido para dueñas de empresas de limpieza. (Opcional)",
@@ -587,7 +565,6 @@ es: {
   alt_photo: "Limpiadora sonriendo mientras trabaja en una casa",
 }
 };
-const LANG_NAMES = { English: 'en', 'Português': 'pt', 'Español': 'es' };
 let currentLang = 'pt';
 /* versão do texto de consentimento exibido neste formulário (versionamento do consentimento) */
 const CONSENT_VERSION = 'waitlist-consent-v1';
@@ -619,8 +596,6 @@ function applyLang(lang) {
   document.querySelectorAll('.lang button').forEach(function (b) {
     b.setAttribute('aria-pressed', b.getAttribute('data-lang') === lang ? 'true' : 'false');
   });
-  const sel = document.getElementById('fLang');
-  sel.value = lang === 'pt' ? 'Português' : lang === 'es' ? 'Español' : 'English';
   try { localStorage.setItem('malyz_lang', lang); } catch (e) {}
 }
 
@@ -706,7 +681,6 @@ document.getElementById('waitlistForm').addEventListener('submit', async functio
   const btnLabel = btn.querySelector('[data-i18n="f_submit"]');
   const name = document.getElementById('fName').value.trim();
   const email = document.getElementById('fEmail').value.trim();
-  const team = document.getElementById('fTeam').value;
   const consent = document.getElementById('fConsent').checked;
   const marketing = document.getElementById('fMarketing').checked;
   const honey = document.querySelector('input[name="_honey"]').value;
@@ -719,12 +693,11 @@ document.getElementById('waitlistForm').addEventListener('submit', async functio
   }
   btn.disabled = true;
   btnLabel.textContent = d.sending;
-  const langName = document.getElementById('fLang').value;
   const payload = {
     name: name,
     email: email,
-    language: LANG_NAMES[langName] || currentLang,
-    team_size: team,
+    language: currentLang,
+    team_size: '', 
     consent: true,
     consent_version: CONSENT_VERSION,
     marketing_consent: marketing,
@@ -752,7 +725,7 @@ document.getElementById('waitlistForm').addEventListener('submit', async functio
     }
     status.classList.add('ok');
     document.getElementById('waitlistForm').reset();
-    applyLang(currentLang); /* repõe idioma, placeholders e selects após o reset */
+    applyLang(currentLang); /* repõe idioma e placeholders após o reset */
   } catch (e) {
     status.textContent = d.err_msg;
     status.classList.add('err');
