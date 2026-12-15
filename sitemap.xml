@@ -1,5 +1,32 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://malyzapp.com/calculadora/</loc>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://malyzapp.com/calculadora/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://malyzapp.com/calculator/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://malyzapp.com/calculadora-es/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://malyzapp.com/calculadora/"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://malyzapp.com/calculator/</loc>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://malyzapp.com/calculadora/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://malyzapp.com/calculator/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://malyzapp.com/calculadora-es/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://malyzapp.com/calculadora/"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://malyzapp.com/calculadora-es/</loc>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://malyzapp.com/calculadora/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://malyzapp.com/calculator/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://malyzapp.com/calculadora-es/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://malyzapp.com/calculadora/"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
   <url>
     <loc>https://isabelle-automation.github.io/malyz-v6-preview/</loc>
     <changefreq>weekly</changefreq>
@@ -12,6 +39,16 @@
   </url>
   <url>
     <loc>https://isabelle-automation.github.io/malyz-v6-preview/terms.html</loc>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://isabelle-automation.github.io/malyz-v6-preview/delete-account.html</loc>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://isabelle-automation.github.io/malyz-v6-preview/support.html</loc>
     <changefreq>yearly</changefreq>
     <priority>0.3</priority>
   </url>
