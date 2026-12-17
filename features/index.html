@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>MALYZ Features — Liz, automatic weekly closing, schedule, team and money</title>
+<meta name="description" content="Meet MALYZ's key features: the Liz assistant, the automatic weekly closing, schedule, clients, team and money — in Portuguese, English and Spanish. Launching in January.">
+<link rel="canonical" href="https://malyzapp.com/features/">
+<link rel="alternate" hreflang="pt-BR" href="https://malyzapp.com/funcoes/">
+<link rel="alternate" hreflang="en" href="https://malyzapp.com/features/">
+<link rel="alternate" hreflang="es" href="https://malyzapp.com/funciones/">
+<link rel="alternate" hreflang="x-default" href="https://malyzapp.com/funcoes/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="MALYZ">
+<meta property="og:title" content="MALYZ Features — Liz, automatic weekly closing, schedule, team and money">
+<meta property="og:description" content="Meet MALYZ's key features: the Liz assistant, the automatic weekly closing, schedule, clients, team and money — in Portuguese, English and Spanish. Launching in January.">
+<meta property="og:locale" content="en_US">
+<meta property="og:url" content="https://malyzapp.com/features/">
+<meta property="og:image" content="https://malyzapp.com/assets/filme-poster-v5.webp">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="MALYZ Features — Liz, automatic weekly closing, schedule, team and money">
+<meta name="twitter:description" content="Meet MALYZ's key features: the Liz assistant, the automatic weekly closing, schedule, clients, team and money — in Portuguese, English and Spanish. Launching in January.">
+<link rel="icon" type="image/png" href="../assets/symbol.png">
+<link rel="preload" href="../assets/fonts/manrope-400.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+@font-face{font-family:'Manrope';src:url('../assets/fonts/manrope-400-ext.woff2') format('woff2');font-weight:400;font-style:normal;font-display:swap;unicode-range:U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF}
+@font-face{font-family:'Manrope';src:url('../assets/fonts/manrope-400.woff2') format('woff2');font-weight:400;font-style:normal;font-display:swap;unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
+@font-face{font-family:'Manrope';src:url('../assets/fonts/manrope-600-ext.woff2') format('woff2');font-weight:600;font-style:normal;font-display:swap;unicode-range:U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF}
+@font-face{font-family:'Manrope';src:url('../assets/fonts/manrope-600.woff2') format('woff2');font-weight:600;font-style:normal;font-display:swap;unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
+:root{
+  --cream:#F7F6F0; --cream-2:#FAFAF7; --white:#FFFFFF; --forest:#164B35; --deep:#103D2B;
+  --soft:#E4EDDF; --muted:#46564B; --border:#E2E5DF; --deepest:#0B3520;
+  --header-h:60px;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:'Manrope',system-ui,-apple-system,'Segoe UI',sans-serif;background:var(--cream);color:var(--muted);line-height:1.55;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{display:block;max-width:100%}
+a{color:var(--forest)}
+.wrap{max-width:1120px;margin:0 auto;padding:0 22px}
+h1,h2,h3{color:var(--deep);line-height:1.16;letter-spacing:-.01em;font-weight:600}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;background:var(--forest);color:#fff;font-weight:600;font-size:16.5px;padding:0 32px;border-radius:999px;text-decoration:none;border:none;cursor:pointer;min-height:54px;transition:background .15s ease}
+.btn:hover{background:var(--deep)}
+.btn.small{padding:0 22px;min-height:42px;font-size:14.5px;background:var(--deep)}
+.btn.small:hover{background:var(--forest)}
+.btn.cream{background:var(--cream);color:var(--deep)}
+.btn.cream:hover{background:#fff}
+header{position:sticky;top:0;z-index:60;background:rgba(247,246,240,.94);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid var(--border)}
+.header-in{display:flex;align-items:center;gap:12px;height:var(--header-h);max-width:1120px;margin:0 auto;padding:0 22px}
+.logo img{height:34px;width:auto}
+.header-right{margin-left:auto;display:flex;align-items:center;gap:10px}
+.lang{display:flex;align-items:center;gap:2px}
+.lang a{border:none;background:transparent;font-size:.74rem;font-weight:400;color:var(--muted);padding:6px 9px;border-radius:999px;cursor:pointer;letter-spacing:.02em;text-decoration:none}
+.lang a[aria-current="true"]{background:var(--soft);color:var(--deep);font-weight:600}
+section{padding:52px 0}
+/* ---------- hero ---------- */
+.hero{padding:64px 0 8px;text-align:center}
+.eyebrow{font-size:12.5px;font-weight:600;letter-spacing:.22em;text-transform:uppercase;color:var(--forest)}
+.hero h1{font-size:clamp(34px,8vw,58px);line-height:1.1;max-width:840px;margin:20px auto 0}
+.hero .sub{font-size:clamp(16.5px,4.4vw,19px);max-width:600px;margin:20px auto 0}
+.hero .cap{margin-top:26px;font-size:13px;color:var(--muted)}
+/* ---------- funções ---------- */
+.feat{padding:44px 0}
+.feat-grid{display:grid;gap:34px;align-items:center;max-width:1020px;margin:0 auto}
+.feat .kick{font-size:12.5px;font-weight:600;letter-spacing:.22em;text-transform:uppercase;color:var(--forest)}
+.feat h2{font-size:clamp(28px,6.4vw,42px);line-height:1.14;margin-top:14px}
+.feat p{font-size:clamp(16px,4.2vw,18px);margin-top:14px;max-width:460px;line-height:1.55}
+.feat .shot{justify-self:center;width:min(250px,68vw)}
+.feat .shot .phone{border:6px solid var(--deep);border-radius:38px;overflow:hidden;background:#fff;box-shadow:0 24px 48px rgba(16,61,43,.18)}
+.feat .shot img{width:100%;height:auto}
+@media (min-width:860px){
+  .feat{padding:58px 0}
+  .feat-grid{grid-template-columns:1.05fr .95fr;gap:56px}
+  .feat.alt .txt{order:2}
+  .feat.alt .shot{order:1}
+  .feat .shot{width:262px}
+}
+/* ---------- rede / proteção ---------- */
+.net{background:var(--deep);color:#DCE9DC;text-align:center}
+.net .kick{font-size:12.5px;font-weight:600;letter-spacing:.22em;text-transform:uppercase;color:#9FC3A8}
+.net h2{color:#fff;font-size:clamp(27px,6.2vw,38px);margin-top:14px}
+.net .frame{margin-top:12px;font-size:15px;color:rgba(255,255,255,.78)}
+.net-grid{display:grid;gap:14px;max-width:1020px;margin:38px auto 0;text-align:left}
+.net-item{background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.14);border-radius:18px;padding:24px 26px}
+.net-item h3{color:#fff;font-size:20px}
+.net-item p{font-size:15.5px;margin-top:6px;color:rgba(255,255,255,.85);line-height:1.5}
+@media (min-width:860px){.net-grid{grid-template-columns:repeat(3,1fr)}}
+/* ---------- encerramento ---------- */
+.closing{position:relative;background:var(--cream);text-align:center;padding:64px 0 70px}
+.closing h2{font-size:clamp(27px,6.4vw,40px);line-height:1.18;max-width:680px;margin:0 auto}
+.closing p{margin-top:14px;font-size:16.5px}
+.closing .cta-row{margin-top:28px}
+/* ---------- rodapé ---------- */
+footer{background:var(--deepest);color:#C9D8C6;padding:52px 0 40px}
+.foot-in{display:flex;flex-wrap:wrap;gap:26px;align-items:flex-start;justify-content:space-between;max-width:1120px;margin:0 auto;padding:0 22px}
+.foot-brand{display:flex;align-items:center;gap:10px;text-decoration:none}
+.foot-brand img{height:30px;width:auto}
+.foot-name{color:#fff;font-weight:600;font-size:1.3rem;letter-spacing:.22em}
+.foot-slogan{font-weight:600;color:#fff;letter-spacing:.1em;text-transform:uppercase;font-size:.8rem;margin-top:12px}
+.foot-links{display:flex;gap:22px;flex-wrap:wrap}
+.foot-links a{color:#C9D8C6;text-decoration:none;font-weight:600;font-size:.93rem}
+.foot-links a:hover{color:#fff}
+.foot-base{max-width:1120px;margin:30px auto 0;padding:20px 22px 0;border-top:1px solid rgba(255,255,255,.14);font-size:.85rem;display:flex;flex-wrap:wrap;gap:10px;justify-content:space-between}
+@media (max-width:640px){
+  :root{--header-h:54px}
+  .logo img{height:27px}
+  .header-in{gap:8px;padding:0 14px}
+  .lang a{padding:5px 8px;font-size:.7rem}
+  header .btn.small{padding:0 16px;min-height:38px;font-size:.85rem}
+  section{padding:42px 0}
+  .feat p{margin-left:auto;margin-right:auto}
+  .feat .txt{text-align:center}
+  .feat p{max-width:520px}
+}
+@media (max-width:400px){
+  .header-in{padding:0 10px;gap:6px}
+  .logo img{height:23px}
+  .lang a{padding:5px 5px;font-size:.68rem}
+  header .btn.small{padding:0 10px;min-height:36px;font-size:.8rem}
+}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="header-in">
+    <a class="logo" href="../index.html" aria-label="MALYZ"><img src="../assets/logo-horizontal-transp.png" alt="MALYZ" width="560" height="145"></a>
+    <div class="header-right">
+      <div class="lang" role="group" aria-label="Language">
+        <a href="../funcoes/">PT</a>
+        <a href="../features/" aria-current="true">EN</a>
+        <a href="../funciones/">ES</a>
+      </div>
+      <a class="btn small" href="../index.html?lang=en#cadastro">Join the list</a>
+    </div>
+  </div>
+</header>
+
+<main>
+<section class="hero">
+  <div class="wrap">
+    <p class="eyebrow">MALYZ · Launching in January</p>
+    <h1>Your whole company. In the palm of your hand.</h1>
+    <p class="sub">The features that make the difference for your cleaning company.</p>
+    <p class="cap">Real app screens, with demo company data.</p>
+  </div>
+</section>
+
+<section class="feat">
+  <div class="wrap">
+    <div class="feat-grid">
+      <div class="txt">
+        <p class="kick">Liz</p>
+        <h2>Just ask Liz.</h2>
+        <p>By voice or text: your schedule, your team and your money. MALYZ's assistant answers in your language.</p>
+      </div>
+      <div class="shot"><div class="phone"><img src="../assets/app-home.webp" alt="MALYZ home screen, with the Liz assistant" width="780" height="1360" loading="lazy"></div></div>
+    </div>
+  </div>
+</section>
+<section class="feat alt">
+  <div class="wrap">
+    <div class="feat-grid">
+      <div class="txt">
+        <p class="kick">Weekly closing</p>
+        <h2>Your weekly closing, done.</h2>
+        <p>What came in, what your team cost, what's left. No chasing WhatsApp chats, no spreadsheets.</p>
+      </div>
+      <div class="shot"><div class="phone"><img src="../assets/app-fechamento.webp" alt="MALYZ weekly closing, with team amounts and what is left" width="810" height="1180" loading="lazy"></div></div>
+    </div>
+  </div>
+</section>
+<section class="feat">
+  <div class="wrap">
+    <div class="feat-grid">
+      <div class="txt">
+        <p class="kick">Schedule & clients</p>
+        <h2>Your whole company, in one place.</h2>
+        <p>Full schedule, clients and properties — with each home's history and instructions.</p>
+      </div>
+      <div class="shot"><div class="phone"><img src="../assets/app-agenda.webp" alt="MALYZ schedule with the week's cleanings" width="780" height="1704" loading="lazy"></div></div>
+    </div>
+  </div>
+</section>
+<section class="feat alt">
+  <div class="wrap">
+    <div class="feat-grid">
+      <div class="txt">
+        <p class="kick">Team</p>
+        <h2>Team, without the chaos.</h2>
+        <p>Who works when, what each helper earned, what's been paid — and what's still owed.</p>
+      </div>
+      <div class="shot"><div class="phone"><img src="../assets/app-equipe.webp" alt="Team in MALYZ, with each helper's earnings and payments" width="810" height="1728" loading="lazy"></div></div>
+    </div>
+  </div>
+</section>
+<section class="feat">
+  <div class="wrap">
+    <div class="feat-grid">
+      <div class="txt">
+        <p class="kick">Money</p>
+        <h2>Money under control.</h2>
+        <p>Received, to receive and your company's expenses, always in sight.</p>
+      </div>
+      <div class="shot"><div class="phone"><img src="../assets/app-dinheiro.webp" alt="Company money in MALYZ: received, to receive and expenses" width="810" height="1728" loading="lazy"></div></div>
+    </div>
+  </div>
+</section>
+<section class="feat alt">
+  <div class="wrap">
+    <div class="feat-grid">
+      <div class="txt">
+        <p class="kick">Trilingual</p>
+        <h2>In everyone's own language.</h2>
+        <p>Portuguese, English and Spanish, with built-in translation: the owner and the team, each in their own language.</p>
+      </div>
+      <div class="shot"><div class="phone"><img src="../assets/app-traducao.webp" alt="MALYZ built-in translation between Portuguese, English and Spanish" width="810" height="1728" loading="lazy"></div></div>
+    </div>
+  </div>
+</section>
+
+<section class="net">
+  <div class="wrap">
+    <p class="kick">The MALYZ network</p>
+    <h2>A network that has your company's back.</h2>
+    <p class="frame">Part of the January launch.</p>
+    <div class="net-grid">
+      <div class="net-item"><h3>Day Pass</h3><p>Team coverage across companies in the MALYZ network.</p></div>
+      <div class="net-item"><h3>Connect</h3><p>Cleaning companies connected, working together.</p></div>
+      <div class="net-item"><h3>Payment Protection</h3><p>Protection for your company's payments.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="closing">
+  <div class="wrap">
+    <h2>A new chapter for your cleaning company.</h2>
+    <p>MALYZ · Launching in January.</p>
+    <div class="cta-row"><a class="btn" href="../index.html?lang=en#cadastro">Discover MALYZ</a></div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="foot-in">
+    <div>
+      <a class="foot-brand" href="../index.html" aria-label="MALYZ"><img src="../assets/symbol-white.png" alt="" width="256" height="122"><span class="foot-name">MALYZ</span></a>
+      <p class="foot-slogan">Where cleaners become CEOs.</p>
+      <p style="margin-top:8px;font-size:.93rem">The management app for cleaning companies.</p>
+    </div>
+    <nav class="foot-links">
+      <a href="../privacy.html">Privacy</a>
+      <a href="../terms.html">Terms</a>
+      <a href="https://www.instagram.com/malyzapp" target="_blank" rel="noopener">Instagram</a>
+      <a href="../calculator/">Price calculator</a>
+      <a href="mailto:support@malyzapp.com">support@malyzapp.com</a>
+    </nav>
+  </div>
+  <div class="foot-base">
+    <span>© 2026 MALYZ. All rights reserved.</span>
+    <span>Made for cleaning companies.</span>
+  </div>
+</footer>
+
+</body>
+</html>
