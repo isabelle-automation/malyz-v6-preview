@@ -28,6 +28,33 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://malyzapp.com/funcoes/</loc>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://malyzapp.com/funcoes/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://malyzapp.com/features/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://malyzapp.com/funciones/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://malyzapp.com/funcoes/"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://malyzapp.com/features/</loc>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://malyzapp.com/funcoes/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://malyzapp.com/features/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://malyzapp.com/funciones/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://malyzapp.com/funcoes/"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://malyzapp.com/funciones/</loc>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://malyzapp.com/funcoes/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://malyzapp.com/features/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://malyzapp.com/funciones/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://malyzapp.com/funcoes/"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://isabelle-automation.github.io/malyz-v6-preview/</loc>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
